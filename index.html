@@ -1,0 +1,823 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red248\green250\blue251;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0\c90196;\cssrgb\c97647\c98431\c98824;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE html>\
+<html lang="fr">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Oumayma Behi | D\'e9veloppeuse Mobile & Cloud</title>\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">\
+    <script src="https://unpkg.com/lucide@latest"></script>\
+    <style>\
+        :root \{\
+            --fuchsia: #ff00ff;\
+            --fuchsia-dark: #c000c0;\
+            --fuchsia-light: #ff40ff;\
+            --black: #000000;\
+            --black-light: #0a0a0a;\
+        \}\
+        \
+        body \{\
+            font-family: 'Inter', sans-serif;\
+            background: #000000;\
+            color: #ffffff;\
+            overflow-x: hidden;\
+        \}\
+        \
+        h1, h2, h3, .font-display \{\
+            font-family: 'Space Grotesk', sans-serif;\
+        \}\
+        \
+        /* Fuchsia Gradient Text */\
+        .gradient-text \{\
+            background: linear-gradient(135deg, #ff00ff 0%, #ff40ff 50%, #ff00ff 100%);\
+            -webkit-background-clip: text;\
+            -webkit-text-fill-color: transparent;\
+            background-clip: text;\
+        \}\
+        \
+        .gradient-text-animated \{\
+            background: linear-gradient(90deg, #ff00ff, #ff80ff, #ff00ff, #ff40ff);\
+            background-size: 300% 100%;\
+            -webkit-background-clip: text;\
+            -webkit-text-fill-color: transparent;\
+            background-clip: text;\
+            animation: gradient-shift 3s ease infinite;\
+        \}\
+        \
+        @keyframes gradient-shift \{\
+            0%, 100% \{ background-position: 0% 50%; \}\
+            50% \{ background-position: 100% 50%; \}\
+        \}\
+        \
+        /* Glassmorphism with fuchsia tint */\
+        .glass \{\
+            background: rgba(255, 0, 255, 0.03);\
+            backdrop-filter: blur(10px);\
+            border: 1px solid rgba(255, 0, 255, 0.1);\
+        \}\
+        \
+        .glass-strong \{\
+            background: rgba(0, 0, 0, 0.9);\
+            backdrop-filter: blur(20px);\
+            border-bottom: 1px solid rgba(255, 0, 255, 0.2);\
+        \}\
+        \
+        /* Glow Effects */\
+        .glow-fuchsia \{\
+            box-shadow: 0 0 40px rgba(255, 0, 255, 0.3);\
+        \}\
+        \
+        .glow-fuchsia-strong \{\
+            box-shadow: 0 0 80px rgba(255, 0, 255, 0.4);\
+        \}\
+        \
+        .glow-hover:hover \{\
+            box-shadow: 0 0 60px rgba(255, 0, 255, 0.5);\
+            border-color: rgba(255, 0, 255, 0.5);\
+        \}\
+        \
+        /* Floating Animation */\
+        .float \{\
+            animation: float 6s ease-in-out infinite;\
+        \}\
+        \
+        @keyframes float \{\
+            0%, 100% \{ transform: translateY(0px); \}\
+            50% \{ transform: translateY(-20px); \}\
+        \}\
+        \
+        /* Grid Background */\
+        .grid-bg \{\
+            background-image: \
+                linear-gradient(rgba(255, 0, 255, 0.05) 1px, transparent 1px),\
+                linear-gradient(90deg, rgba(255, 0, 255, 0.05) 1px, transparent 1px);\
+            background-size: 50px 50px;\
+        \}\
+        \
+        /* Skill Card */\
+        .skill-card \{\
+            transition: all 0.3s ease;\
+            background: rgba(255, 0, 255, 0.02);\
+            border: 1px solid rgba(255, 0, 255, 0.1);\
+        \}\
+        \
+        .skill-card:hover \{\
+            transform: translateY(-5px) scale(1.02);\
+            border-color: rgba(255, 0, 255, 0.5);\
+            box-shadow: 0 10px 40px rgba(255, 0, 255, 0.2);\
+        \}\
+        \
+        /* Timeline */\
+        .timeline-line \{\
+            background: linear-gradient(to bottom, #ff00ff, #ff40ff, #ff00ff);\
+        \}\
+        \
+        /* Scroll Reveal */\
+        .reveal \{\
+            opacity: 0;\
+            transform: translateY(30px);\
+            transition: all 0.8s ease;\
+        \}\
+        \
+        .reveal.active \{\
+            opacity: 1;\
+            transform: translateY(0);\
+        \}\
+        \
+        /* Custom Scrollbar */\
+        ::-webkit-scrollbar \{\
+            width: 10px;\
+        \}\
+        \
+        ::-webkit-scrollbar-track \{\
+            background: #000000;\
+        \}\
+        \
+        ::-webkit-scrollbar-thumb \{\
+            background: #330033;\
+            border-radius: 5px;\
+        \}\
+        \
+        ::-webkit-scrollbar-thumb:hover \{\
+            background: #ff00ff;\
+        \}\
+        \
+        /* Mobile Menu */\
+        .mobile-menu \{\
+            transform: translateX(100%);\
+            transition: transform 0.3s ease;\
+            background: #000000;\
+            border-left: 1px solid rgba(255, 0, 255, 0.2);\
+        \}\
+        \
+        .mobile-menu.open \{\
+            transform: translateX(0);\
+        \}\
+        \
+        /* Typing Cursor */\
+        .typing-cursor::after \{\
+            content: '|';\
+            animation: blink 1s infinite;\
+            color: #ff00ff;\
+        \}\
+        \
+        @keyframes blink \{\
+            0%, 50% \{ opacity: 1; \}\
+            51%, 100% \{ opacity: 0; \}\
+        \}\
+        \
+        /* Button Styles */\
+        .btn-fuchsia \{\
+            background: linear-gradient(135deg, #ff00ff 0%, #c000c0 100%);\
+            box-shadow: 0 4px 30px rgba(255, 0, 255, 0.3);\
+        \}\
+        \
+        .btn-fuchsia:hover \{\
+            box-shadow: 0 6px 40px rgba(255, 0, 255, 0.5);\
+            transform: translateY(-2px);\
+        \}\
+        \
+        .btn-outline \{\
+            border: 1px solid rgba(255, 0, 255, 0.3);\
+            background: transparent;\
+        \}\
+        \
+        .btn-outline:hover \{\
+            background: rgba(255, 0, 255, 0.1);\
+            border-color: rgba(255, 0, 255, 0.6);\
+        \}\
+        \
+        /* Particle Canvas */\
+        #particles \{\
+            position: fixed;\
+            top: 0;\
+            left: 0;\
+            width: 100%;\
+            height: 100%;\
+            pointer-events: none;\
+            z-index: 0;\
+        \}\
+        \
+        /* Neon Border Animation */\
+        @keyframes neon-pulse \{\
+            0%, 100% \{ box-shadow: 0 0 5px rgba(255, 0, 255, 0.2); \}\
+            50% \{ box-shadow: 0 0 20px rgba(255, 0, 255, 0.4); \}\
+        \}\
+        \
+        .neon-border \{\
+            animation: neon-pulse 2s ease-in-out infinite;\
+        \}\
+        \
+        /* Radial Gradient Background */\
+        .bg-radial-fuchsia \{\
+            background: radial-gradient(circle at 50% 50%, rgba(255, 0, 255, 0.1) 0%, transparent 70%);\
+        \}\
+    </style>\
+<base target="_blank">\
+</head>\
+<body class="antialiased bg-black">\
+\
+    <!-- Particle Background -->\
+    <canvas id="particles"></canvas>\
+\
+    <!-- Navigation -->\
+    <nav class="fixed top-0 w-full z-50 glass-strong">\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\
+            <div class="flex justify-between items-center h-16">\
+                <div class="flex-shrink-0 flex items-center">\
+                    <span class="font-display font-bold text-2xl gradient-text-animated">OB.</span>\
+                </div>\
+                \
+                <!-- Desktop Menu -->\
+                <div class="hidden md:flex space-x-8">\
+                    <a href="#home" class="text-gray-300 hover:text-fuchsia-400 transition-colors text-sm font-medium">Accueil</a>\
+                    <a href="#about" class="text-gray-300 hover:text-fuchsia-400 transition-colors text-sm font-medium">\'c0 propos</a>\
+                    <a href="#skills" class="text-gray-300 hover:text-fuchsia-400 transition-colors text-sm font-medium">Comp\'e9tences</a>\
+                    <a href="#experience" class="text-gray-300 hover:text-fuchsia-400 transition-colors text-sm font-medium">Parcours</a>\
+                    <a href="#contact" class="px-4 py-2 rounded-full btn-fuchsia text-white text-sm font-medium transition-all">Contact</a>\
+                </div>\
+\
+                <!-- Mobile Menu Button -->\
+                <button id="mobile-menu-btn" class="md:hidden text-fuchsia-400 hover:text-fuchsia-300">\
+                    <i data-lucide="menu" class="w-6 h-6"></i>\
+                </button>\
+            </div>\
+        </div>\
+\
+        <!-- Mobile Menu -->\
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 h-full w-64 z-50 p-6">\
+            <button id="close-menu" class="absolute top-4 right-4 text-fuchsia-400 hover:text-fuchsia-300">\
+                <i data-lucide="x" class="w-6 h-6"></i>\
+            </button>\
+            <div class="flex flex-col space-y-6 mt-12">\
+                <a href="#home" class="text-gray-300 hover:text-fuchsia-400 text-lg transition-colors">Accueil</a>\
+                <a href="#about" class="text-gray-300 hover:text-fuchsia-400 text-lg transition-colors">\'c0 propos</a>\
+                <a href="#skills" class="text-gray-300 hover:text-fuchsia-400 text-lg transition-colors">Comp\'e9tences</a>\
+                <a href="#experience" class="text-gray-300 hover:text-fuchsia-400 text-lg transition-colors">Parcours</a>\
+                <a href="#contact" class="text-fuchsia-400 font-medium text-lg">Contact</a>\
+            </div>\
+        </div>\
+    </nav>\
+\
+    <!-- Hero Section -->\
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden bg-black">\
+        <div class="absolute inset-0 grid-bg opacity-30"></div>\
+        <div class="absolute inset-0 bg-radial-fuchsia"></div>\
+        \
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">\
+            <div class="mb-6 inline-block">\
+                <span class="px-4 py-2 rounded-full glass text-sm font-medium text-fuchsia-300 border border-fuchsia-500/30 neon-border">\
+                    Disponible pour de nouvelles opportunit\'e9s\
+                </span>\
+            </div>\
+            \
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">\
+                Oumayma <span class="gradient-text-animated">Behi</span>\
+            </h1>\
+            \
+            <div class="h-12 mb-8">\
+                <p class="text-xl md:text-2xl text-gray-400 font-light typing-cursor" id="typing-text"></p>\
+            </div>\
+            \
+            <p class="max-w-2xl mx-auto text-gray-400 text-lg mb-10 leading-relaxed">\
+                D\'e9veloppeuse Mobile chez <span class="text-fuchsia-400 font-medium">WebLinx</span> & \'c9tudiante en Ing\'e9nierie Cloud Computing \'e0 <span class="text-fuchsia-400 font-medium">Iteam University</span>. \
+                Passionn\'e9e par la cr\'e9ation d'applications mobiles performantes et l'architecture cloud moderne.\
+            </p>\
+            \
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">\
+                <a href="#contact" class="px-8 py-4 rounded-full btn-fuchsia text-white font-semibold transition-all">\
+                    Me Contacter\
+                </a>\
+                <a href="#skills" class="px-8 py-4 rounded-full btn-outline text-white font-semibold transition-all">\
+                    Voir mes comp\'e9tences\
+                </a>\
+            </div>\
+\
+            <!-- Tech Stack Preview -->\
+            <div class="mt-16 flex flex-wrap justify-center gap-4">\
+                <div class="flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-fuchsia-200 border border-fuchsia-500/20">\
+                    <i data-lucide="smartphone" class="w-4 h-4 text-fuchsia-400"></i>\
+                    <span>Android & iOS</span>\
+                </div>\
+                <div class="flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-fuchsia-200 border border-fuchsia-500/20">\
+                    <i data-lucide="cloud" class="w-4 h-4 text-fuchsia-400"></i>\
+                    <span>Cloud Computing</span>\
+                </div>\
+                <div class="flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-fuchsia-200 border border-fuchsia-500/20">\
+                    <i data-lucide="code" class="w-4 h-4 text-fuchsia-400"></i>\
+                    <span>Full Stack</span>\
+                </div>\
+            </div>\
+        </div>\
+\
+        <!-- Floating Elements -->\
+        <div class="absolute top-1/4 left-10 w-32 h-32 bg-fuchsia-500/10 rounded-full blur-3xl float"></div>\
+        <div class="absolute bottom-1/4 right-10 w-40 h-40 bg-fuchsia-500/10 rounded-full blur-3xl float" style="animation-delay: 2s;"></div>\
+        <div class="absolute top-1/2 left-1/4 w-24 h-24 bg-fuchsia-400/5 rounded-full blur-2xl float" style="animation-delay: 4s;"></div>\
+    </section>\
+\
+    <!-- About Section -->\
+    <section id="about" class="py-24 relative bg-black">\
+        <div class="absolute inset-0 bg-radial-fuchsia opacity-50"></div>\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">\
+            <div class="grid md:grid-cols-2 gap-12 items-center">\
+                <div class="reveal">\
+                    <h2 class="font-display text-4xl font-bold mb-6">\
+                        Double expertise <span class="gradient-text">Mobile & Cloud</span>\
+                    </h2>\
+                    <div class="space-y-4 text-gray-400 leading-relaxed">\
+                        <p>\
+                            Actuellement d\'e9veloppeuse mobile chez <strong class="text-fuchsia-400">WebLinx</strong>, je con\'e7ois des applications \
+                            Android et iOS performantes en utilisant des technologies modernes comme Ionic, React Native et Angular.\
+                        </p>\
+                        <p>\
+                            En parall\'e8le, je poursuis mes \'e9tudes en <strong class="text-fuchsia-400">Ing\'e9nierie Cloud Computing and Virtualization</strong> \
+                            \'e0 Iteam University, ce qui me permet de ma\'eetriser l'architecture cloud, la conteneurisation et les infrastructures modernes.\
+                        </p>\
+                        <p>\
+                            Cette double comp\'e9tence me permet d'appr\'e9hender les projets dans leur globalit\'e9 : du d\'e9veloppement frontend \
+                            mobile jusqu'au d\'e9ploiement cloud scalable.\
+                        </p>\
+                    </div>\
+                    \
+                    <div class="mt-8 flex gap-6">\
+                        <div class="text-center">\
+                            <div class="text-3xl font-bold text-fuchsia-400">2+</div>\
+                            <div class="text-sm text-gray-500">Ann\'e9es d'exp\'e9rience</div>\
+                        </div>\
+                        <div class="w-px bg-fuchsia-900/50"></div>\
+                        <div class="text-center">\
+                            <div class="text-3xl font-bold text-fuchsia-400">10+</div>\
+                            <div class="text-sm text-gray-500">Technologies</div>\
+                        </div>\
+                        <div class="w-px bg-fuchsia-900/50"></div>\
+                        <div class="text-center">\
+                            <div class="text-3xl font-bold text-fuchsia-400">\uc0\u8734 </div>\
+                            <div class="text-sm text-gray-500">Passion</div>\
+                        </div>\
+                    </div>\
+                </div>\
+                \
+                <div class="relative reveal">\
+                    <div class="absolute inset-0 bg-gradient-to-r from-fuchsia-600 to-fuchsia-400 rounded-2xl blur-3xl opacity-20"></div>\
+                    <div class="relative glass rounded-2xl p-8 border border-fuchsia-500/20 glow-fuchsia">\
+                        <div class="grid grid-cols-2 gap-4">\
+                            <div class="space-y-4">\
+                                <div class="glass p-4 rounded-xl border border-fuchsia-500/10 hover:border-fuchsia-500/30 transition-colors">\
+                                    <i data-lucide="smartphone" class="w-8 h-8 text-fuchsia-400 mb-2"></i>\
+                                    <h3 class="font-semibold text-white">Mobile Dev</h3>\
+                                    <p class="text-sm text-gray-400">Android & iOS natif et cross-platform</p>\
+                                </div>\
+                                <div class="glass p-4 rounded-xl border border-fuchsia-500/10 hover:border-fuchsia-500/30 transition-colors">\
+                                    <i data-lucide="server" class="w-8 h-8 text-fuchsia-400 mb-2"></i>\
+                                    <h3 class="font-semibold text-white">Backend</h3>\
+                                    <p class="text-sm text-gray-400">Node.js, APIs RESTful</p>\
+                                </div>\
+                            </div>\
+                            <div class="space-y-4 mt-8">\
+                                <div class="glass p-4 rounded-xl border border-fuchsia-500/10 hover:border-fuchsia-500/30 transition-colors">\
+                                    <i data-lucide="cloud" class="w-8 h-8 text-fuchsia-400 mb-2"></i>\
+                                    <h3 class="font-semibold text-white">Cloud</h3>\
+                                    <p class="text-sm text-gray-400">Virtualisation & Architecture</p>\
+                                </div>\
+                                <div class="glass p-4 rounded-xl border border-fuchsia-500/10 hover:border-fuchsia-500/30 transition-colors">\
+                                    <i data-lucide="layout" class="w-8 h-8 text-fuchsia-400 mb-2"></i>\
+                                    <h3 class="font-semibold text-white">Frontend</h3>\
+                                    <p class="text-sm text-gray-400">Angular, React, UI/UX</p>\
+                                </div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Skills Section -->\
+    <section id="skills" class="py-24 relative bg-black">\
+        <div class="absolute inset-0 bg-radial-fuchsia opacity-30"></div>\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">\
+            <div class="text-center mb-16 reveal">\
+                <h2 class="font-display text-4xl font-bold mb-4">Stack <span class="gradient-text">Technique</span></h2>\
+                <p class="text-gray-400">Technologies que j'utilise au quotidien</p>\
+            </div>\
+\
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">\
+                <!-- Mobile -->\
+                <div class="skill-card rounded-2xl p-6 reveal">\
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center mb-4 border border-fuchsia-500/30">\
+                        <i data-lucide="smartphone" class="w-6 h-6 text-fuchsia-400"></i>\
+                    </div>\
+                    <h3 class="font-semibold text-white mb-3">Mobile</h3>\
+                    <div class="flex flex-wrap gap-2">\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Ionic</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Android</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">iOS</span>\
+                    </div>\
+                </div>\
+\
+                <!-- Frontend -->\
+                <div class="skill-card rounded-2xl p-6 reveal" style="transition-delay: 100ms;">\
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center mb-4 border border-fuchsia-500/30">\
+                        <i data-lucide="layout" class="w-6 h-6 text-fuchsia-400"></i>\
+                    </div>\
+                    <h3 class="font-semibold text-white mb-3">Frontend</h3>\
+                    <div class="flex flex-wrap gap-2">\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Angular</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">React</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">HTML/CSS</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Bootstrap</span>\
+                    </div>\
+                </div>\
+\
+                <!-- Backend -->\
+                <div class="skill-card rounded-2xl p-6 reveal" style="transition-delay: 200ms;">\
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center mb-4 border border-fuchsia-500/30">\
+                        <i data-lucide="server" class="w-6 h-6 text-fuchsia-400"></i>\
+                    </div>\
+                    <h3 class="font-semibold text-white mb-3">Backend</h3>\
+                    <div class="flex flex-wrap gap-2">\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Node.js</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Java</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">API REST</span>\
+                    </div>\
+                </div>\
+\
+                <!-- Cloud -->\
+                <div class="skill-card rounded-2xl p-6 reveal" style="transition-delay: 300ms;">\
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center mb-4 border border-fuchsia-500/30">\
+                        <i data-lucide="cloud" class="w-6 h-6 text-fuchsia-400"></i>\
+                    </div>\
+                    <h3 class="font-semibold text-white mb-3">Cloud & Ops</h3>\
+                    <div class="flex flex-wrap gap-2">\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Virtualisation</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">Cloud Arch</span>\
+                        <span class="px-3 py-1 rounded-full bg-fuchsia-950/50 text-xs text-fuchsia-200 border border-fuchsia-500/20">DevOps</span>\
+                    </div>\
+                </div>\
+            </div>\
+\
+            <!-- Skill Bars -->\
+            <div class="mt-16 grid md:grid-cols-2 gap-8 reveal">\
+                <div class="space-y-6">\
+                    <div>\
+                        <div class="flex justify-between mb-2">\
+                            <span class="text-sm font-medium text-gray-300">D\'e9veloppement Mobile</span>\
+                            <span class="text-sm text-fuchsia-400">90%</span>\
+                        </div>\
+                        <div class="h-2 bg-fuchsia-950/50 rounded-full overflow-hidden border border-fuchsia-900/30">\
+                            <div class="h-full bg-gradient-to-r from-fuchsia-600 to-fuchsia-400 rounded-full shadow-[0_0_10px_rgba(255,0,255,0.5)]" style="width: 90%"></div>\
+                        </div>\
+                    </div>\
+                    <div>\
+                        <div class="flex justify-between mb-2">\
+                            <span class="text-sm font-medium text-gray-300">Angular / Frontend</span>\
+                            <span class="text-sm text-fuchsia-400">85%</span>\
+                        </div>\
+                        <div class="h-2 bg-fuchsia-950/50 rounded-full overflow-hidden border border-fuchsia-900/30">\
+                            <div class="h-full bg-gradient-to-r from-fuchsia-600 to-fuchsia-400 rounded-full shadow-[0_0_10px_rgba(255,0,255,0.5)]" style="width: 85%"></div>\
+                        </div>\
+                    </div>\
+                </div>\
+                <div class="space-y-6">\
+                    <div>\
+                        <div class="flex justify-between mb-2">\
+                            <span class="text-sm font-medium text-gray-300">Node.js / Backend</span>\
+                            <span class="text-sm text-fuchsia-400">80%</span>\
+                        </div>\
+                        <div class="h-2 bg-fuchsia-950/50 rounded-full overflow-hidden border border-fuchsia-900/30">\
+                            <div class="h-full bg-gradient-to-r from-fuchsia-600 to-fuchsia-400 rounded-full shadow-[0_0_10px_rgba(255,0,255,0.5)]" style="width: 80%"></div>\
+                        </div>\
+                    </div>\
+                    <div>\
+                        <div class="flex justify-between mb-2">\
+                            <span class="text-sm font-medium text-gray-300">Cloud & Virtualisation</span>\
+                            <span class="text-sm text-fuchsia-400">75%</span>\
+                        </div>\
+                        <div class="h-2 bg-fuchsia-950/50 rounded-full overflow-hidden border border-fuchsia-900/30">\
+                            <div class="h-full bg-gradient-to-r from-fuchsia-600 to-fuchsia-400 rounded-full shadow-[0_0_10px_rgba(255,0,255,0.5)]" style="width: 75%"></div>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Experience Timeline -->\
+    <section id="experience" class="py-24 relative bg-black">\
+        <div class="absolute inset-0 bg-radial-fuchsia opacity-40"></div>\
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">\
+            <div class="text-center mb-16 reveal">\
+                <h2 class="font-display text-4xl font-bold mb-4">Parcours <span class="gradient-text">Professionnel</span></h2>\
+                <p class="text-gray-400">Mon exp\'e9rience et ma formation</p>\
+            </div>\
+\
+            <div class="relative">\
+                <!-- Timeline Line -->\
+                <div class="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 h-full w-0.5 timeline-line shadow-[0_0_10px_rgba(255,0,255,0.5)]"></div>\
+\
+                <!-- WebLinx -->\
+                <div class="relative mb-12 reveal">\
+                    <div class="md:flex items-center justify-between">\
+                        <div class="md:w-5/12 md:text-right mb-4 md:mb-0">\
+                            <div class="glass p-6 rounded-2xl border border-fuchsia-500/20 glow-hover">\
+                                <span class="text-fuchsia-400 text-sm font-semibold">Pr\'e9sent</span>\
+                                <h3 class="text-xl font-bold text-white mt-2">D\'e9veloppeuse Mobile</h3>\
+                                <p class="text-fuchsia-300 font-medium">WebLinx</p>\
+                                <p class="text-gray-500 text-sm mt-2">D\'e9veloppement d'applications Android et iOS avec Ionic et Angular. Int\'e9gration d'APIs et optimisation des performances mobiles.</p>\
+                                <div class="mt-3 flex flex-wrap gap-2 justify-end">\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">Ionic</span>\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">Angular</span>\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">Node.js</span>\
+                                </div>\
+                            </div>\
+                        </div>\
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-fuchsia-500 rounded-full border-4 border-black shadow-[0_0_10px_rgba(255,0,255,0.8)] z-10"></div>\
+                        <div class="md:w-5/12"></div>\
+                    </div>\
+                </div>\
+\
+                <!-- Iteam University -->\
+                <div class="relative mb-12 reveal">\
+                    <div class="md:flex items-center justify-between">\
+                        <div class="md:w-5/12"></div>\
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-fuchsia-400 rounded-full border-4 border-black shadow-[0_0_10px_rgba(255,0,255,0.8)] z-10"></div>\
+                        <div class="md:w-5/12 md:pl-8 mb-4 md:mb-0">\
+                            <div class="glass p-6 rounded-2xl border border-fuchsia-500/20 glow-hover">\
+                                <span class="text-fuchsia-400 text-sm font-semibold">En cours</span>\
+                                <h3 class="text-xl font-bold text-white mt-2">Ing\'e9nierie Cloud Computing</h3>\
+                                <p class="text-fuchsia-300 font-medium">Iteam University</p>\
+                                <p class="text-gray-500 text-sm mt-2">Formation en architecture cloud, virtualisation, conteneurisation et infrastructures distribu\'e9es. Double comp\'e9tence technique.</p>\
+                                <div class="mt-3 flex flex-wrap gap-2">\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">Cloud</span>\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">Virtualisation</span>\
+                                    <span class="px-2 py-1 rounded bg-fuchsia-950/50 text-xs text-fuchsia-300 border border-fuchsia-500/20">DevOps</span>\
+                                </div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Contact Section -->\
+    <section id="contact" class="py-24 relative bg-black">\
+        <div class="absolute inset-0 bg-radial-fuchsia opacity-50"></div>\
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">\
+            <div class="glass rounded-3xl p-8 md:p-12 border border-fuchsia-500/20 glow-fuchsia reveal">\
+                <div class="text-center mb-10">\
+                    <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Travaillons <span class="gradient-text">ensemble</span></h2>\
+                    <p class="text-gray-400">Vous avez un projet mobile ou cloud ? Discutons-en !</p>\
+                </div>\
+\
+                <div class="grid md:grid-cols-2 gap-8">\
+                    <div class="space-y-6">\
+                        <a href="mailto:oumaimabehi100@gmail.com" class="flex items-start space-x-4 group">\
+                            <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center flex-shrink-0 border border-fuchsia-500/30 group-hover:bg-fuchsia-500/30 transition-colors">\
+                                <i data-lucide="mail" class="w-6 h-6 text-fuchsia-400"></i>\
+                            </div>\
+                            <div>\
+                                <h3 class="font-semibold text-white group-hover:text-fuchsia-400 transition-colors">Email</h3>\
+                                <p class="text-gray-400 text-sm mt-1 group-hover:text-fuchsia-300 transition-colors">oumaimabehi100@gmail.com</p>\
+                            </div>\
+                        </a>\
+                        \
+                        <div class="flex items-start space-x-4">\
+                            <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center flex-shrink-0 border border-fuchsia-500/30">\
+                                <i data-lucide="map-pin" class="w-6 h-6 text-fuchsia-400"></i>\
+                            </div>\
+                            <div>\
+                                <h3 class="font-semibold text-white">Localisation</h3>\
+                                <p class="text-gray-400 text-sm mt-1">Tunisie</p>\
+                            </div>\
+                        </div>\
+\
+                        <div class="flex items-start space-x-4">\
+                            <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 flex items-center justify-center flex-shrink-0 border border-fuchsia-500/30">\
+                                <i data-lucide="briefcase" class="w-6 h-6 text-fuchsia-400"></i>\
+                            </div>\
+                            <div>\
+                                <h3 class="font-semibold text-white">Disponibilit\'e9</h3>\
+                                <p class="text-gray-400 text-sm mt-1">Open to work / Freelance</p>\
+                            </div>\
+                        </div>\
+                    </div>\
+\
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message envoy\'e9 !');">\
+                        <div>\
+                            <input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl bg-black border border-fuchsia-500/30 text-white placeholder-gray-500 focus:outline-none focus:border-fuchsia-500 transition-colors focus:shadow-[0_0_15px_rgba(255,0,255,0.3)]">\
+                        </div>\
+                        <div>\
+                            <input type="email" placeholder="Votre email" class="w-full px-4 py-3 rounded-xl bg-black border border-fuchsia-500/30 text-white placeholder-gray-500 focus:outline-none focus:border-fuchsia-500 transition-colors focus:shadow-[0_0_15px_rgba(255,0,255,0.3)]">\
+                        </div>\
+                        <div>\
+                            <textarea rows="4" placeholder="Votre message" class="w-full px-4 py-3 rounded-xl bg-black border border-fuchsia-500/30 text-white placeholder-gray-500 focus:outline-none focus:border-fuchsia-500 transition-colors resize-none focus:shadow-[0_0_15px_rgba(255,0,255,0.3)]"></textarea>\
+                        </div>\
+                        <button type="submit" class="w-full py-4 rounded-xl btn-fuchsia text-white font-semibold transition-all">\
+                            Envoyer le message\
+                        </button>\
+                    </form>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Footer -->\
+    <footer class="py-8 border-t border-fuchsia-900/30 bg-black">\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">\
+            <div class="mb-4 md:mb-0">\
+                <span class="font-display font-bold text-xl gradient-text">Oumayma Behi</span>\
+                <p class="text-gray-500 text-sm mt-1">D\'e9veloppeuse Mobile & Cloud</p>\
+            </div>\
+            <div class="flex space-x-6">\
+                <a href="https://github.com/elbehioumaymasem" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-fuchsia-400 transition-colors">\
+                    <i data-lucide="github" class="w-5 h-5"></i>\
+                </a>\
+                <a href="https://www.linkedin.com/in/oumayma-behi-745720224" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-fuchsia-400 transition-colors">\
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>\
+                </a>\
+                <a href="mailto:oumaimabehi100@gmail.com" class="text-gray-400 hover:text-fuchsia-400 transition-colors">\
+                    <i data-lucide="mail" class="w-5 h-5"></i>\
+                </a>\
+            </div>\
+        </div>\
+        <div class="text-center mt-8 text-gray-600 text-sm">\
+            \'a9 2026 Oumayma Behi. Tous droits r\'e9serv\'e9s.\
+        </div>\
+    </footer>\
+\
+    <script>\
+        // Initialize Lucide Icons\
+        lucide.createIcons();\
+\
+        // Mobile Menu Toggle\
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');\
+        const closeMenuBtn = document.getElementById('close-menu');\
+        const mobileMenu = document.getElementById('mobile-menu');\
+\
+        mobileMenuBtn.addEventListener('click', () => \{\
+            mobileMenu.classList.add('open');\
+        \});\
+\
+        closeMenuBtn.addEventListener('click', () => \{\
+            mobileMenu.classList.remove('open');\
+        \});\
+\
+        mobileMenu.querySelectorAll('a').forEach(link => \{\
+            link.addEventListener('click', () => \{\
+                mobileMenu.classList.remove('open');\
+            \});\
+        \});\
+\
+        // Typing Effect\
+        const texts = [\
+            "D\'e9veloppeuse Mobile Android & iOS",\
+            "\'c9tudiante en Cloud Computing",\
+            "Full Stack Developer",\
+            "Passionn\'e9e par l'innovation"\
+        ];\
+        let textIndex = 0;\
+        let charIndex = 0;\
+        let isDeleting = false;\
+        const typingElement = document.getElementById('typing-text');\
+\
+        function type() \{\
+            const currentText = texts[textIndex];\
+            \
+            if (isDeleting) \{\
+                typingElement.textContent = currentText.substring(0, charIndex - 1);\
+                charIndex--;\
+            \} else \{\
+                typingElement.textContent = currentText.substring(0, charIndex + 1);\
+                charIndex++;\
+            \}\
+\
+            let typeSpeed = isDeleting ? 50 : 100;\
+\
+            if (!isDeleting && charIndex === currentText.length) \{\
+                typeSpeed = 2000;\
+                isDeleting = true;\
+            \} else if (isDeleting && charIndex === 0) \{\
+                isDeleting = false;\
+                textIndex = (textIndex + 1) % texts.length;\
+                typeSpeed = 500;\
+            \}\
+\
+            setTimeout(type, typeSpeed);\
+        \}\
+\
+        type();\
+\
+        // Scroll Reveal Animation\
+        const observerOptions = \{\
+            threshold: 0.1,\
+            rootMargin: "0px 0px -50px 0px"\
+        \};\
+\
+        const observer = new IntersectionObserver((entries) => \{\
+            entries.forEach(entry => \{\
+                if (entry.isIntersecting) \{\
+                    entry.target.classList.add('active');\
+                \}\
+            \});\
+        \}, observerOptions);\
+\
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));\
+\
+        // Fuchsia Particles\
+        const canvas = document.getElementById('particles');\
+        const ctx = canvas.getContext('2d');\
+        let particles = [];\
+\
+        function resizeCanvas() \{\
+            canvas.width = window.innerWidth;\
+            canvas.height = window.innerHeight;\
+        \}\
+\
+        resizeCanvas();\
+        window.addEventListener('resize', resizeCanvas);\
+\
+        class Particle \{\
+            constructor() \{\
+                this.x = Math.random() * canvas.width;\
+                this.y = Math.random() * canvas.height;\
+                this.size = Math.random() * 2;\
+                this.speedX = Math.random() * 0.5 - 0.25;\
+                this.speedY = Math.random() * 0.5 - 0.25;\
+                this.opacity = Math.random() * 0.5;\
+            \}\
+\
+            update() \{\
+                this.x += this.speedX;\
+                this.y += this.speedY;\
+\
+                if (this.x > canvas.width) this.x = 0;\
+                if (this.x < 0) this.x = canvas.width;\
+                if (this.y > canvas.height) this.y = 0;\
+                if (this.y < 0) this.y = canvas.height;\
+            \}\
+\
+            draw() \{\
+                ctx.fillStyle = `rgba(255, 0, 255, $\{this.opacity\})`;\
+                ctx.beginPath();\
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);\
+                ctx.fill();\
+            \}\
+        \}\
+\
+        function initParticles() \{\
+            particles = [];\
+            const particleCount = Math.min(window.innerWidth / 10, 100);\
+            for (let i = 0; i < particleCount; i++) \{\
+                particles.push(new Particle());\
+            \}\
+        \}\
+\
+        function animateParticles() \{\
+            ctx.clearRect(0, 0, canvas.width, canvas.height);\
+            particles.forEach(particle => \{\
+                particle.update();\
+                particle.draw();\
+            \});\
+            requestAnimationFrame(animateParticles);\
+        \}\
+\
+        initParticles();\
+        animateParticles();\
+\
+        // Smooth Scroll\
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => \{\
+            anchor.addEventListener('click', function (e) \{\
+                e.preventDefault();\
+                const target = document.querySelector(this.getAttribute('href'));\
+                if (target) \{\
+                    target.scrollIntoView(\{\
+                        behavior: 'smooth',\
+                        block: 'start'\
+                    \});\
+                \}\
+            \});\
+        \});\
+\
+        // Navbar Background on Scroll\
+        const nav = document.querySelector('nav');\
+        window.addEventListener('scroll', () => \{\
+            if (window.scrollY > 50) \{\
+                nav.classList.add('border-b', 'border-fuchsia-500/20');\
+            \} else \{\
+                nav.classList.remove('border-b', 'border-fuchsia-500/20');\
+            \}\
+        \});\
+    </script>\
+</body>\
+</html>}
